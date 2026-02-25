@@ -1,0 +1,31 @@
+MySQL Database
+database = https://jobfair.trang.psu.ac.th/phpmyadmin
+host : localhost
+user : lineoa
+pass : lineoa12345*
+
+
+LINE Developers = developers.line.biz
+LINE Business ID = manager.line.biz
+
+
+Menu
+ที่ตั้งที่ทำการไปรษณีย์ = https://thailandpost-oa.com/location
+สร้างใบจ่าหน้า = https://thailandpost-oa.com/sender
+รายชื่อติดต่อ = https://thailandpost-oa.com/sender
+ขอความช่วยเหลือ = https://www.thailandpost.co.th/un/contact
+
+Card
+EMS = https://thailandpost-oa.com/ems
+ลงทะเบียน ในประเทศ = https://thailandpost-oa.com/service
+ในประเทศ = https://thailandpost-oa.com/service
+
+
+
+
+Messaging API overview = https://developers.line.biz/en/docs/messaging-api/overview/#how-it-works
+Messaging API reference = https://developers.line.biz/en/reference/messaging-api/#message-event
+Messaging API richmenu = https://developers.line.biz/en/reference/messaging-api/#message-event
+
+Line Bot Designer = https://developers.line.biz/en/docs/messaging-api/download-bot-designer/#bot-designer-for-macos
+

@@ -1,0 +1,74 @@
+{
+  "sftp://192.168.224.61:22@lineoa": {
+    "var": {
+      "www": {
+        "html": {
+          "lineoa": {
+            ".cache": {},
+            "nitiwat": {
+              "line_login_form.php": {
+                "type": "-",
+                "size": 2441,
+                "lmtime": 1707328163693,
+                "modified": false
+              },
+              "authen.php": {
+                "type": "-",
+                "size": 2836,
+                "lmtime": 1707328173041,
+                "modified": false
+              },
+              "nitiwat.php": {
+                "type": "-",
+                "size": 2621,
+                "lmtime": 1707290341629,
+                "modified": false
+              },
+              "default_richmenu_logged_on.json": {
+                "type": "-",
+                "size": 397,
+                "lmtime": 1707326499054,
+                "modified": false
+              },
+              "line_login_form_close.php": {
+                "type": "-",
+                "size": 348,
+                "lmtime": 1707328092023,
+                "modified": false
+              },
+              "default_richmenu_login.json": {
+                "type": "-",
+                "size": 406,
+                "lmtime": 1707326952033,
+                "modified": false
+              }
+            },
+            ".bash_history": {
+              "type": "-",
+              "size": 63,
+              "lmtime": 0,
+              "modified": false
+            },
+            "assets": {
+              "images": {
+                "rich_menu_login.png": {
+                  "type": "-",
+                  "size": 223243,
+                  "lmtime": 1669693373702,
+                  "modified": false
+                },
+                "line_rich_menu_logged_on.png": {
+                  "type": "-",
+                  "size": 158032,
+                  "lmtime": 1669694633309,
+                  "modified": false
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$version": 1
+}

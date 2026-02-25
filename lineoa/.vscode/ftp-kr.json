@@ -1,0 +1,13 @@
+{
+  "host": "192.168.224.61",
+  "username": "lineoa",
+  "password": "lineoa12345*",
+  "remotePath": "/var/www/html/lineoa",
+  "protocol": "sftp",
+  "port": 22,
+  "fileNameEncoding": "utf8",
+  "autoUpload": true,
+  "autoDelete": true,
+  "autoDownload": false,
+  "ignore": [".git", "/.vscode"]
+}
